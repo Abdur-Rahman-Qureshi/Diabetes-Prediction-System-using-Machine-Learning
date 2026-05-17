@@ -1,2 +1,2 @@
 # Diabetes-Prediction-System-using-Machine-Learning
-This is Machine Learning based Project which is Diabetes Prediction System using the SVM Classification Algorithm to predict wether a person is diabetic or not.
+Developed a Diabetes Prediction System using the Diabetes dataset to classify patients as diabetic or non-diabetic based on medical parameters. The project involved data analysis, feature standardization, and splitting the dataset into training and testing sets. Implemented a Support Vector Machine (SVM) with a linear kernel, achieving 78% accuracy on the test data. Built an end-to-end predictive system capable of delivering instant predictions, demonstrating the practical application of machine learning in healthcare.
